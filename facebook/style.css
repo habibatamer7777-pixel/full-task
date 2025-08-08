@@ -1,0 +1,336 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.navbar{
+    width: 100%;
+    height: 50px;
+    background-color: rgb(88, 78, 78);
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 15px;
+    position: relative;
+    z-index: 1;
+}
+.rtl{
+    color: aliceblue;
+    transition: all 1s;
+}
+.rtl i{
+    padding: 5px;
+    size: 100px;
+}
+ .text{
+    font-size: 40px;
+    color: aliceblue;
+    padding-right: 20px;
+}
+.texto{
+    justify-content: center;
+    display: flex;
+    align-items: center;
+}
+/* end-navbar */
+
+/* start-header */
+.head{
+    width: 100%;
+    height: 470px;
+    background-image: url(./OIP5.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position-y: center;
+}
+.div1 img{
+    border-radius: 50%;
+    width: 180px;
+    height: 150px;
+    margin-top: 380px;
+    margin-left: 20px;
+}
+.div1 h2{
+    margin-left: 50px;
+}
+.story{
+    margin-top: 0px;
+    margin-left: 900px;
+    box-sizing: border-box;
+    padding: 10px 30px;
+    transition: all 1s;
+    background-color: blue;
+    border-radius: 50px;
+    border: none;
+    font-size: 20px;
+    font-family: sans-serif;
+}
+.story:hover{
+    transform: translate(5px 0px);
+    background-color: rgb(139, 139, 130);
+}
+.story span{
+    color: white;
+}
+.edit{
+    background-color: rgb(172, 172, 180);
+    border: none;
+    border-radius: 50px;
+    padding: 10px 30px;
+    font-size: 20px;
+    font-family: sans-serif;
+    transition: all 1s;
+}
+.edit:hover{
+    transform: translate(5px 0px);
+    background-color: rgb(139, 139, 130);
+}
+.edit span{
+    color: white;
+}
+.div1 #icon2{
+    box-sizing: content-box;
+    background-color: rgb(172, 172, 180);
+    border: none;
+    border-radius: 50px;
+    padding: 10px 10px;
+    transition: all 1s;
+}
+.div1 #icon2:hover{
+    transform: translate(5px 0px);
+    background-color: rgb(139, 139, 130);
+}
+
+/* end-header */
+
+/*start-sec1*/
+
+.sec1{
+    width: 100%;
+    height: 60px;
+    position: relative;
+    background-color: rgb(170, 162, 162);
+    border-radius: 30px;
+}
+.sec1 .tt{
+    align-items: center;
+    justify-content: start;
+    display: flex;
+    margin-top: 158px;
+}
+.tt h2{
+   padding: 18px 10px;
+   font-size: 20px;
+   color: white;
+   transition: all 1s;
+}
+.tt h2:hover{
+    transform: translate(5px 0);
+    color: rgb(86, 83, 231);
+}
+#icon3{
+    color: white;
+}
+#icon3:hover{
+    transform: translate(5px 0);
+    color: rgb(86, 83, 231);
+}
+#yy{
+   padding-left: 780px;
+   color: white;
+}
+#yy:hover{
+    transform: translate(5px 0);
+    color: rgb(86, 83, 231);
+}
+/* end-sec1 */
+
+/* start-sec2 */
+.container{
+    width: 100%;
+    height: 500px;
+    position: relative;
+    background-color: whitesmoke;
+}
+.box1{
+    width: 40%;
+    height: 500px;
+    margin-top: 10px;
+    position: absolute;
+    background-color: rgb(170, 162, 162);
+    border-radius: 30px;
+    margin-left: 10px;
+}
+.sec2 .box1 h2{
+    padding-top: 25px;
+    padding: 5px 20px;
+    font-family: sans-serif;
+    font-size: 23px;
+    color: white;
+}
+.sec2 .box1 p{
+    padding: 10px 15px;
+    color: whitesmoke;
+}
+.sec2 .box1 button{
+    padding: 10px 50px;
+    border: none;
+    background-color: rgb(182, 175, 175);
+    border-radius: 60px;
+    align-items: center;
+    display: flex;
+    transition: all 1s;
+}
+.b1{
+    margin-bottom: 25px;
+    margin-top: 10px;
+    margin-left: 33%;
+    font-size: 20px;
+    font-family: sans-serif;
+    font-weight: 500;
+}
+.b2{
+    margin-bottom: 25px;
+    margin-top: 10px;
+    margin-left: 30%;
+    font-size: 20px;
+    font-family: sans-serif;
+    font-weight: 500;
+}
+.sec2 .box1 button:hover{
+    transform: translate(5px 0);
+    color: rgb(86, 83, 231);
+}
+.sec2 .box1 img{
+    width: 150px;
+    height: 150px;
+    border-radius: 30px;
+    margin-left: 20px;
+    transition: all 1s;
+}
+.sec2 .box1 img:hover{
+    transform: translatey( 5px);
+}
+.b3{
+    margin-bottom: 35px;
+    margin-top: 10px;
+    margin-left: 30%;
+    font-size: 20px;
+    font-family: sans-serif;
+    font-weight: 500;
+}
+.box2{
+    width: 50%;
+    height: 100px;
+    position: absolute;
+    left: 630px;
+    top: 10px;
+    background-color: rgb(170, 162, 162);
+    border-radius: 30px;
+}
+.sec2 .box2 input{
+    padding: 10px 150px;
+    margin-left: 20px;
+    margin-top: 0px;
+    border: none;
+    background-color: rgb(182, 175, 175);
+    border-radius: 50px;
+    margin-top: 20px;
+}
+.sec2 .rr{
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+    font-family: sans-serif;
+    color: white;
+    transition: all 1s;
+}
+#t1{
+    margin-left: 20px;
+    color: red;
+}
+.t1{
+    margin-left: 5px;
+    margin-right: 20px;
+}
+#t2{
+    margin-left: 20px;
+    color: rgb(101, 79, 121);
+}
+.t2{
+    margin-left: 5px;
+    margin-right: 20px;
+}
+#t3{
+    margin-left: 20px;
+    color: blanchedalmond;
+}
+.t3{
+    margin-left: 5px;
+}
+.t1:hover{
+    transform: translate(5px 0);
+    color: rgb(160, 160, 221);
+}
+.t2:hover{
+    transform: translate(5px 0);
+    color: rgb(163, 163, 221);
+}
+.t3:hover{
+    transform: translate(5px 0);
+    color: rgb(153, 153, 223);
+}
+.box2 input:hover{
+    transform: translate(5px 0);
+    color: rgb(252, 251, 250);
+}
+.Post1{
+    background-color: rgb(150, 148, 148);
+    position: absolute;
+    margin-top: 25px;
+    padding: 10px;
+    border-radius: 30px;
+}
+.im1{
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    margin-top: 10px;
+}
+.Post1 h3{
+    padding-left: 45px;
+    color: black;
+}
+.Post1 p{
+    color: whitesmoke;
+    padding: 10px 10px;
+}
+.im2{
+    border-radius: 30px;
+    padding-left: 20px;
+}
+ 
+/* end-sec2 */
+
+/*start-sec3 */
+
+.container2{
+    width: 100%;
+    position: relative;
+    display: flex;
+    justify-content: end;
+    align-items: end;
+    margin-top: 1000px;
+}
+.post2{
+    margin-top: 90px;
+    background-color: rgb(150, 148, 148);
+    width: 50%;
+    position: absolute;
+    margin-right: 35px;
+    border-radius: 30px;
+    padding-left: 10px;
+}
+.post2 p{
+    color: whitesmoke;
+    padding: 5px 5px;
+}
